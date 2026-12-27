@@ -1,20 +1,21 @@
 {
- "name": "citeurl",
- "package": "citeurl",
- "version": "1.0.0",
- "title": "مكتبة citeurl للغة APL",
- "description": "معالجة الاستشهادات القانونية في النصوص بأسماء عربية: استخراج الجهات وروابطها وأسمائها.",
- "entry": "citeurl_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "citeurl"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "citeurl"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-citeurl"
+  "name": "citeurl",
+  "package": "citeurl",
+  "version": "1.0.0",
+  "title": "مكتبة citeurl للغة APL",
+  "description": "معالجة الاستشهادات القانونية في النصوص بأسماء عربية: استخراج الجهات وروابطها وأسمائها.",
+  "entry": "citeurl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "citeurl",
+    "markdown"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "citeurl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-citeurl"
 }
